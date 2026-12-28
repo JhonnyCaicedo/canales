@@ -1,0 +1,609 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
+#EXTVLCOPT:network-caching=1000
+
+#EXTGRP: group-title="BALONCESTO" group-logo="https://www.soyvisual.org/sites/default/files/styles/twitter_card/public/images/photos/dep_0002.jpg"
+#EXTGRP: group-title="DAZN" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Dazn-logo.png/601px-Dazn-logo.png"
+#EXTGRP: group-title="EUROSPORT" group-logo="https://logos-world.net/wp-content/uploads/2022/05/Eurosport-Logo.png"
+#EXTGRP: group-title="FORMULA 1" group-logo="https://i.ibb.co/2Ndmtbp/f1.png"
+#EXTGRP: group-title="HYPERMOTION" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/LaLiga_Hypermotion_2023_Vertical_Logo.svg/2335px-LaLiga_Hypermotion_2023_Vertical_Logo.svg.png"
+#EXTGRP: group-title="LA LIGA" group-logo="https://i.ibb.co/sp6dD8h2/laliga-logo.png"
+#EXTGRP: group-title="LIGA DE CAMPEONES" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Liga_de_Campeones_por_Movistar_Plus%2B_2023_Logo.svg/2560px-Liga_de_Campeones_por_Movistar_Plus%2B_2023_Logo.svg.png"
+#EXTGRP: group-title="MOVISTAR" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png"
+#EXTGRP: group-title="MOVISTAR DEPORTES" group-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Deportes_por_Movistar_Plus%2B_2022_logo.svg/2560px-Deportes_por_Movistar_Plus%2B_2022_logo.svg.png"
+#EXTGRP: group-title="OTROS" group-logo="https://i.ibb.co/zVNFsy0F/logo-otros.png"
+#EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
+#EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
+
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 720p *
+acestream://d70c3045c16bcc00107efa071589fdeef09447a7
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
+acestream://f5c1472dea24100c071b50dfac30a0d1d10605c5
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
+acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
+acestream://d20221c109bb12a97d8041f3a6d98e2e1b89a179
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
+acestream://8706a7531516285f1379173ba9eb8776712d9e19
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
+acestream://4934dddd75745bbf6b429eebecc31ba4d76622cb
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
+acestream://4cbd47856dd905cd4bfeba7b860f88a01296672b
+#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p *
+acestream://10fc38a9d78f71ddd14fb62a1197afeba41af155
+#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p **
+acestream://e40a80f41edfa17a6861d162c282025a8809c85c
+#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p *
+acestream://47bbf754f2e3bf618a59470cb416c1c4899e6b82
+#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
+acestream://0814944e3d708706c6cdbfd7419432f5939d406f
+#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
+acestream://d0d480f81c3f83c9aa7d23c9ea845e54989cf41b
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p *
+acestream://4cfa51e43e508481585c363e804bee25516d6c70
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p *
+acestream://7d5ecb35d49a7f8d191df5c8201e8521d799142a
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 720p **
+acestream://4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 1080p *
+acestream://7f263fac3277f731396fbe35d131958bd95d0bbd
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 1080p **
+acestream://fc4d4552898065f010da2a8988d97572525274e7
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p *
+acestream://152223e19a6909d4877de2fc1566285e65fe7410
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p **
+acestream://63633adafa955d7d720e0f2753b4b59185056dcb
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p *
+acestream://4c07ff1d1b205dd5a84ee5348cf2fea8adb73484
+#EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p **
+acestream://5f380655e3f93828fd92b2de0e12487cd06aa11b
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/M6h4Qyd/euro2.png" group-title="EUROSPORT",Eurosport 2 720p **
+acestream://5ba6446adf5d6f949f5c859797c71aa70893a220
+#EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/M6h4Qyd/euro2.png" group-title="EUROSPORT",Eurosport 2 1080p *
+acestream://6c40db4a124582e3ef9b6417873a20a509aadf85
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p *
+acestream://7734a9281a834f22870a1ab797a9a3df49fb3cb4
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
+acestream://0f03f14e6ededc02cc0dca88475b7c3f186014d9
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
+acestream://c87302f283af6cece66055d3d6ff17219c85200f
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
+acestream://c35234c93b77805dc79d9d4d6d2b69921b9962a7
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 720p *
+acestream://3c867b7e274faf7250911ea50c829ee28df2d3af
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 1080p **
+acestream://05927d2aac2575e5cc831aca6cbc6c9470336989
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 720p *
+acestream://a79a718ce80bb339a852238bdf536c2cfcc1e9ea
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 1080p *
+acestream://dd6354679c6ac02e563a774ec9bfdc3d4a7ffcaa
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 1080p **
+acestream://8410fad3c6184184bf2f019a9eaeaa798fc4174d
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p *
+acestream://5d19715e288709e65259d88cedc868acd841544c
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p **
+acestream://3430abed3bf9ecfb9e7414d16f60861a2baad047
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
+acestream://14e73312b21fca0d2b02f131ec81684fccb0b0f1
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
+acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
+acestream://d617b21308586dd2e7519d100908373e016d10d6
+#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-2-es.png" group-title="LA LIGA",DAZN LaLiga 2 720p *
+acestream://acc344ec3a5e06ced6294ec9b76642d6855d39fa
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p **
+acestream://aa018b37861b055a7b72a667208e13977831910e
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://093ee9a0b6b526f37f1b746b181b705041c072ae
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://bc9b30e2b9f68f1bf8086bbb8a91769d79542f0c
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://050b5aa555e30f2e5c198b82f9569edd9cb11073
+#EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 720p **
+acestream://091b1684e190443b8e7eb384f2949d721dbd4810
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.ibb.co/BZF0xG9/liga3.png" group-title="LA LIGA",M+ LaLiga 3 720p **
+acestream://67bcfed7eb79f3212cd28c069e980504dc1fd0fc
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.ibb.co/BZF0xG9/liga3.png" group-title="LA LIGA",M+ LaLiga 3 1080p **
+acestream://d983a2a16f3ba9fb958864de08a7c759eaf7e033
+#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 720p **
+acestream://03ca98771e5977e4e2336a446755b78bc758fd95
+#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 1080p **
+acestream://28cecf481cc1158b53862d4b60cdebd33fcbc908
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p **
+acestream://b18fa18a41e83367fe04e1117298a565de4dc86d
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p *
+acestream://0bb360701c73c239801cd1ceb36a6b997fccad07
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://3a9f779394def3b1000551ea26b2c7f17b32e9eb
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://15d2861a5994b398aecd5b176fa11e42b24b601e
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 720p *
+acestream://2e8d69cef3a2c20c96599a75b0f48eb5d8ed8d36
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p *
+acestream://de2bcb095154b5d84525fbbf1df5c4d67dab79de
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p **
+acestream://f94015513af2881028d7e1313fa0d3c9acd38326
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 720p *
+acestream://f223638b48e4455db4e5ff41799101a9eec8f81b
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 720p **
+acestream://f8a1df8f047be0e720461cbd56e673d4600ccd02
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 1080p *
+acestream://e4544309af8343a6c27f9b5eff1b8672c9c79d9a
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 1080p **
+acestream://49d827e41bc40d946b7cec2a4325f9bb6dee7fbb
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 4 720p **
+acestream://7f0308360c6b1a405c2fb2837ebb1de2b5110818
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 4 1080p *
+acestream://0262b6aec2aad781e3c731b13bb76c792a541024
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 4 1080p **
+acestream://5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p *
+acestream://cc075d53da01f8cb6d75f23aa989bd875d2830ec
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p **
+acestream://7461a2312849421e9a34e87a54a311830e6813d5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 720p **
+acestream://ee5cb63f1fb7039a8cb05e6671740c4a4ee459f7
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p *
+acestream://cea8501187153d52ee68965c6693d48253d838b3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p **
+acestream://e708f56202d72ee22e29ce5bd36c56092365dd80
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p **
+acestream://8f628eb9dbef9a06890f11301b900b173a9f25b0
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 7 1080p *
+acestream://b3b2def89008bdddb1cf0f22e131a76ce9db8660
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 7 1080p **
+acestream://cebe79d6baed7ead5ba209c1a74dfdced60a2d15
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 8 1080p **
+acestream://61bea9de9a186c2a9bf35c5ab18c323dfc30c10a
+#EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 720p *
+acestream://930ac4d95033723726d8a5223743c5cf2c46c73d
+#EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p *
+acestream://c56dd26f3ef4589bc1e739972c36822189bd2f39
+#EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p **
+acestream://b36a85f184021ab4d81a48d205892eca3ae10431
+#EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="MOVISTAR DEPORTES",M+ Deportes 2 1080p **
+acestream://f4a3f6623e747dfb9a115c9f0014d14615b0f331
+#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="MOVISTAR DEPORTES",M+ Deportes 3 1080p **
+acestream://d51b779ada7ef9985ea2d532f41ea6a5823ec422
+#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-logo="https://i.ibb.co/WDN9NN9/deportes4.png" group-title="MOVISTAR DEPORTES",M+ Deportes 4 1080p **
+acestream://3749fdd45a37d3b0b4e6614081073f71b2f6cc8c
+#EXTINF:-1 tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-5-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M+ Deportes 5 1080p **
+acestream://bbb26dd9e5695452d884ab69dfa042bf0737593e
+#EXTINF:-1 tvg-id="M+ Deportes 7" tvg-logo="https://www.movistarplus.es/recorte/n/caratula5/M2114916V1621463" group-title="MOVISTAR DEPORTES",M+ Deportes 7 1080p *
+acestream://02d8e47501410373834f635bd5e0245626a09540
+#EXTINF:-1 tvg-id="M+ Deportes 8" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-8-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M+ Deportes 8 1080p **
+acestream://0963fa7e172725bc6c298c5a2b3b12d2f1df09e7
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 720p *
+acestream://6cfe4ceccfa3551850fa6d57c98d7a482c493040
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 1080p *
+acestream://a0be4c8e580f963568b83537b73f36ef9f98a690
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 1080p **
+acestream://edc27f62438e240d23e8052e19b303c4430bef62
+#EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/irjqp71744196637.png" group-title="MOVISTAR DEPORTES",M+ Golf 2 1080p *
+acestream://7738272e08cdca80c97db01f1ce6551101717fa5
+#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
+acestream://0e7e52adbc5bf5efa3e6098509875cf21fb5925f
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
+acestream://21f0cc260f8bf89b0070ac0fbb1be8c3f39d80a6
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
+acestream://f184ca43b427732c0a2030c9b1aca8b4e13d714c
+#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p *
+acestream://96a9f7c05cc1b3e9d2ba2a827aca4d055a36ecdd
+#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p *
+acestream://01ada161cd6de464fd42c2e8d87444c78c2905ed
+#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p **
+acestream://037c2dc1d4716fee90aa7408f053a33d8cb7830a
+#EXTINF:-1 tvg-id="La 1 HD" tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="TDT",La 1 TVE 1080p **
+acestream://be19cf03574b4b4fdc9a16cb5af01355097ec19c
+#EXTINF:-1 group-title="TDT",M+ 0 1080p **
+acestream://3bb4ab78251e3e6b973968aad941bd11cf4b3aa7
+#EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
+acestream://121702e9dcfe70087a54f25fc1fb115d70b5339f
+#EXTINF:-1 group-title="AYUDANOS",AYUDANOS **
+acestream://93edf1a956718be0e89248a44c7cf0742bfd2de9
+#EXTINF:-1 tvg-logo="https://cdn-bgp.bluestacks.com/BGP/us/gametiles_com.digiturk.ligtv.jpg" group-title="DEPORTES",Bein Sports 2 TR 1080p *
+acestream://471916d122d97219f6ee59f0a04e3bc5cf29c1e9
+#EXTINF:-1 tvg-logo="https://cdn-bgp.bluestacks.com/BGP/us/gametiles_com.digiturk.ligtv.jpg" group-title="DEPORTES",Bein Sports TR 1080p *
+acestream://66b3dac5efc6732dab433bbbecb292bb1b377e0c
+#EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 720p *
+acestream://e22ff73a1251003e1d2adf7f856c253290e73d89
+#EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 1080p *
+acestream://a76e54c2e2e04efb9720f93fb434a07ece1bb71c
+#EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 1080p **
+acestream://761e7f978a36dff56a37a78003356e41c2202c75
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p *
+acestream://e7db1749513e1c73051393911daa0b73744e692d
+#EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p **
+acestream://1d78709bec29e808d3b1faac099aa80f256590b9
+#EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 720p **
+acestream://7871eb2e71066203f9b6fa7301c1b82f5b839734
+#EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p *
+acestream://285cef3fd38897effbb649df459bc56ef013cb48
+#EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
+acestream://c963fb897fb22007f20452bdf741430ebd46a83d
+#EXTINF:-1 group-title="GOLF",Sky Sport Golf **
+acestream://a2a0bddf8816babbbc1a700521df07f8a27750ea
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p *
+acestream://a4f70e9be6c2bfa0cceda6fd8f03c661a7d82cac
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+acestream://cfb79a738e5a98ac64ab29a2a8ac6798dac8242e
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+acestream://a03585df80be3c4618a55ba17a6144bf8e6d2496
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+acestream://3f09d19bc336875c69cc1887afca91b9d64aec1b
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hXinMW0gpJZ21tefgfVij_aZ3V1g3zS2-Dw5HN2zOXkFZiYrWSHhcEDp9xIKN93eVAgH550-Og=s900-c-k-c0x00ffffff-no-rj" group-title="MOTOGP",Sky Sport MotoGP 1080p **
+acestream://6e8a66edd12e7a36d3fd4800b73434f8017af907
+#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p *
+acestream://2f27aa9b69d3b1b30f81c0c61ee79d8c82a956bd
+
+
+
+#EXTINF:-1 group-title="kids" group-title="🇪🇸 spain",1202 BOING Spain
+acestream://04dc4964d2bddf41da7da028397ed2a3feeea710
+#EXTINF:-1 group-title="sport" group-title="🇪🇸 spain",1203 TELEDEPORTE Spain
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 group-title="entertaining" group-title="🇪🇸 spain",1204 Neox Spain
+acestream://5a7c41f2a3d22446cb80dc9c9f9d1f26867bc542
+#EXTINF:-1 group-title="entertaining" group-title="🇪🇸 spain",1205 NOVA Spain
+acestream://d88f53277cbff8bca0d63d17502d72746b115efe
+#EXTINF:-1 group-title="music" group-title="🇪🇸 spain",1206 MTV Spain
+acestream://9a84a44833e4b8dc39a296584d4f587b7ae3163c
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1207 M+ Accion HD
+acestream://2fb689d18a62b52dac5a4a39b013b7d9ba296751
+#EXTINF:-1 group-title="entertaining" group-title="🇪🇸 spain",1208 Antena 3
+acestream://ea8e71ca4c755812bb753838a31f5357426f2876
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1209 M+ Comedia HD
+acestream://b5b4cf132f1c655ed2f0aaa759a6012db140740a
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1210 M+ Terror HD
+acestream://b331dcd389eaf6d4af356245cc0a02a3c478d3ed
+#EXTINF:-1 group-title="series" group-title="🇪🇸 spain",1211 Calle 13 HD
+acestream://91d38e143c3495dabf3ddf0497af98a227aeb613
+#EXTINF:-1 group-title="entertaining" group-title="🇪🇸 spain",1212 La 1
+acestream://9c079e1bbd01814c107e89187b8c24ba0ac306dd
+#EXTINF:-1 group-title="series" group-title="🇪🇸 spain",1213 M+ Originales HD
+acestream://0364449064d322a1bc0f97d568452053810ef8bc
+#EXTINF:-1 group-title="kids" group-title="🇪🇸 spain",1214 Baby TV
+acestream://d865b49d6ec5844e0bcf8e596ab90a7be8bb28fb
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1215 AXN Movies
+acestream://6b4acf7cab48967eccea5c3e89b1e945ceab457c
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1216 M+ Western HD
+acestream://c5d339864350949aa5311a7aca52d4573818c560
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1217 SkyShowtime 1
+acestream://d98f8926ec3c7c403cec32530f2ab7725cf88bcf
+#EXTINF:-1 group-title="documentaries" group-title="🇪🇸 spain",1218 M+ Documentales HD
+acestream://3c1b00267a398093848ded743cfdb547e2232216
+#EXTINF:-1 group-title="series" group-title="🇪🇸 spain",1219 M+ Drama HD
+acestream://fc469b1e22f9a75bf7079995876955b9b293ef7e
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1220 M+ Hits HD
+acestream://bb78482832c454dfbb932912d65726619f924873
+#EXTINF:-1 group-title="series" group-title="🇪🇸 spain",1221 HBO Max Avances
+acestream://039719b35e6987a9b5888a8f4b903b3d31d2552d
+#EXTINF:-1 group-title="series" group-title="🇪🇸 spain",1222 SYFY HD
+acestream://0abff11099cfe1bb45fac7fd29e996a68a9f1463
+#EXTINF:-1 group-title="entertaining" group-title="🇪🇸 spain",1223 La Sexta HD
+acestream://6fa8e5288e9b91c926134362f7c01320f3eb7ecf
+#EXTINF:-1 group-title="kids" group-title="🇪🇸 spain",1224 Disney Junior
+acestream://280a92fe6ab989ff95cc744ab3e22b50e7829bed
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1225 M+ Indie HD
+acestream://205cf36437bf4e0643398f62f212832d4b8e271f
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1226 M+ Romance HD
+acestream://c8a8710788e86761c4c702ee5cb7164e2a0e2d7a
+#EXTINF:-1 group-title="movies" group-title="🇪🇸 spain",1227 M+ Cine Español HD
+acestream://dc044c79fcde8ed69ed4c878643b09f09e7ccb72
+#EXTINF:-1 group-title="🇪🇸 spain",1228 beIN SPORTS XTRA HD
+acestream://fd869f34346154ca7cd78d46cbf7a6b8671beab5
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1301 V4 Dazn liga 1 ...96a
+acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1302 V4 M.  Liga  ...e38
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1303 V4 M. Liga 2 ...3fe
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1304 V4 M. Liga 3 ...846
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1305 V4 M. Liga 4 ...6f1
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1306 V4 Campeones 1 ...e57
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1309 V4 Campeones 2 ...eea
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1310 V4 Campeones 3 ...373
+acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1311 V4 Campeones 4 ...661
+acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
+#EXTINF:-1 group-title="amateur" group-title="españa-newloop",1312 V4 Campeones 6 ...f65
+acestream://e1cdfc928b5e62d6f37399f95460a67bd7670f65
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1313 V4 M. Golf ...afb
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1314 V4 DAZN 1 ...151
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1315 V4 DAZN 2 ...516
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1316 V4 DAZN 3 ...df9
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1317 V4 DAZN 4 ...3b8
+acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1318 V4 M. Deportes 1 ...2b3
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1319 V4 M. Deportes 2 ...2b5
+acestream://3afe1af18f8ff78e9946856911b00c67477052b5
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1320 V4 M. Deportes 3 ...ed0
+acestream://39fefdecfc953dcf6e7c589739bf486c2e605ed0
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1321 V4 M. Deportes 4 ...869
+acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1322 V4 M. Deportes 5 ...a90
+acestream://3230cdca852a10325222e3c546e499e31d547a90
+#EXTINF:-1 group-title="españa-newloop" group-title="sport",1323 V4 M. Deportes 6 ...f7c
+acestream://8f982a0d6e3196c12d0034142b65008321150f7c
+#EXTINF:-1 group-title="regional" group-title="turquía",2001 Bein Sports 1 ...a52
+acestream://118416583faa3fb4f03800173429b6b844b43a52
+#EXTINF:-1 group-title="regional" group-title="turquía",2002 Bein Sports 2 ...a05
+acestream://48bee10b883f17c7186d60f1e8022dca0ba41a05
+#EXTINF:-1 group-title="regional" group-title="turquía",2003 Bein Sports 3 ...d62
+acestream://ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 group-title="regional" group-title="turquía",2004 Bein Sports 4 ...f9d
+acestream://7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
+#EXTINF:-1 group-title="regional" group-title="turquía",2005 Bein Sports HABER ...5f3
+acestream://47c1b3a68d03bd190fed521d144ad08fa0f195f3
+#EXTINF:-1 group-title="sport" group-title="usa",2011 ESPN 1 ...442
+acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
+#EXTINF:-1 group-title="sport" group-title="usa",2012 ESPN 2 ...394
+acestream://664eb5fe460b96941aed633959a845b185cd8394
+#EXTINF:-1 group-title="sport" group-title="usa",2013 Fox Sports 1 ...898
+acestream://c9c062941fbecb16ce29437f346ea7177d720898
+#EXTINF:-1 group-title="sport" group-title="usa",2014 Fox Sports 2 ...3b7
+acestream://cba8d369eac629b577750edb90370cd1c5fb03b7
+#EXTINF:-1 group-title="sport" group-title="usa",2015 NBA TV ...d95
+acestream://e72d03fb9694164317260f684470be9ab781ed95
+#EXTINF:-1 group-title="sport" group-title="usa",2016 Tennis Channel ...3ac
+acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2021 TNT Sport 1 HD ...c5b
+acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2022 TNT Sport 2 HD ...801
+acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2023 TNT Sport 3 HD ...033
+acestream://5f966c123759de46dff29c379266b7a403452033
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2024 TNT Sport 4 HD ...bce
+acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2025 Sky Sport Football ...26d
+acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2026 Sky Sport Main Event ...f5e
+acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2027 Sky Sport Premier League ...38e
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2028 Sky Sports+ ...79c
+acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2029 Premier Sports 1 ...565
+acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
+#EXTINF:-1 group-title="inglaterra" group-title="sport",2030 Premier Sports 2 ...537
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 group-title="inglaterra",2031 Premier Sports 3 ...ec7
+acestream://ec77a974cdcdb203119eab7e44a30110647ddf03
+#EXTINF:-1 group-title="portugal" group-title="sport",2041 Eleven Sport 1 ...51b
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 group-title="portugal" group-title="sport",2042 Eleven Sport 2 ...fce
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 group-title="portugal" group-title="sport",2043 Eleven Sport 3 ...f1e
+acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 group-title="portugal" group-title="sport",2044 Eleven Sport 4 ...b98
+acestream://0f32c0131a2d9444996410801f4e18b04384db98
+#EXTINF:-1 group-title="portugal" group-title="sport",2045 Eleven Sport 5 ...08a
+acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a
+#EXTINF:-1 group-title="portugal" group-title="sport",2046 Eleven Sport 6 ...a80
+acestream://50b6d2b5fd59fefb9f4fd2176994d418f2b94a80
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2051 ESPN 1 ...dab
+acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2052 ESPN 2 ...e63
+acestream://3e0ba6867173f345d482d80c771f1a5dc3b37e63
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2053 ESPN 3 ...40a
+acestream://a97cafedefe189d63e52eadc5c9bbc351b01540a
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2054 ESPN 4 ...87a
+acestream://5f9b19c57195cc28ab81e0ec8cad03b55118687a
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2055 Ziggo Sport ...058
+acestream://fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2056 Ziggo Sport 2 ...027
+acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2057 Ziggo Sport 3 ...b2e
+acestream://7f50e06f715720e944cce35fa90b6b7a8db04b2e
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2058 Ziggo Sport 4 ...93d
+acestream://36dfc36084b2138d3451c4700b462ac1094d693d
+#EXTINF:-1 group-title="paísesbajos" group-title="sport",2059 Ziggo Sport 6 ...6ed
+acestream://9231f38e71a85ad24b4c11a5e360992e30c916ed
+#EXTINF:-1 group-title="polonia" group-title="regional",2061 Eleven Sport 1 4k ...652
+acestream://7ac2d74ef6df9d15012992d7e0e635a95f58c652
+#EXTINF:-1 group-title="polonia" group-title="regional",2062 Eleven Sport 1 ...f00
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 group-title="polonia" group-title="regional",2063 Eleven Sport 2 ...1f9
+acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9
+#EXTINF:-1 group-title="polonia" group-title="regional",2064 Eleven Sport 3 ...212
+acestream://b146ee4b6e16c9df58e27bd02ffd6cea840ff212
+#EXTINF:-1 group-title="polonia" group-title="regional",2065 Eleven Sport 4 ...e09
+acestream://458a0ddd7d193f6d2750cd14d03a47f47a808e09
+#EXTINF:-1 group-title="polonia" group-title="regional",2066 Canal+ Sports 1 ...cc7
+acestream://cc7b8c39f70aa342248d02c8ab55bafdb4116ed7
+#EXTINF:-1 group-title="polonia" group-title="regional",2067 Canal+ Sports 2 ...639
+acestream://6390b1ab967a25777ea2dde1d41b7400cc0601d3
+#EXTINF:-1 group-title="polonia" group-title="regional",2068 Canal+ Sports 3 ...3e8
+acestream://3e87464ed8c42ed14464461ea08860a3040a8944
+#EXTINF:-1 group-title="polonia" group-title="regional",2069 Canal+ Sports 4 ...044
+acestream://04448c3ca0b7518819491e468adbabc8a2551bd7
+#EXTINF:-1 group-title="polonia" group-title="regional",2070 Canal+ Sports 5 ...5f5
+acestream://5f595b1bbade5e7c915d99f90645f4c30d4ba540
+#EXTINF:-1 group-title="polonia" group-title="regional",2071 Polsat Sport ...92b
+acestream://92b6ba09dae4bbb8a67a405125d08ca8d15380ee
+#EXTINF:-1 group-title="polonia" group-title="regional",2072 Polsat Sport 2 ...ef2
+acestream://ef2cf11fc83f4f15a33c9a514a7afd2bce73122f
+#EXTINF:-1 group-title="polonia" group-title="regional",2073 Sport Klub ...355
+acestream://35575a31d76f6c5f5e9e6364dacfdeca3b85f2ee
+#EXTINF:-1 group-title="polonia" group-title="regional",2074 Polsat Sport Fight ...9ef
+acestream://9e7fe279f421b734a8af9e68320955fd16f80b4b
+#EXTINF:-1 group-title="polonia" group-title="regional",2075 Polsat Sport Premium 1 ...99f
+acestream://4ce55db7e578ff52a6e526cf610e477464b8a99f
+#EXTINF:-1 group-title="polonia" group-title="regional",2076 Polsat Sport Premium 2 ...95f
+acestream://3147c586346aee00c005d1caa55204d38678c95f
+#EXTINF:-1 group-title="polonia" group-title="regional",2077 Polsat  ...c12
+acestream://c1293ef063e72781be0d93c84d12ec1efbcc961d
+#EXTINF:-1 group-title="polonia" group-title="regional",2078 TVP Sport HD ...867
+acestream://d6f0a6377c31f68b1c1c071e0a8f9f105a455867
+#EXTINF:-1 group-title="polonia" group-title="regional",2079 TVP  HD ...d31
+acestream://d31d828052a432246e59e7d0d640bd55a64f1859
+#EXTINF:-1 group-title="polonia" group-title="regional",2080 Super Polsat  HD ... 7b2
+acestream://08c50b100359024b6e334b82452747ee12feb7b2
+#EXTINF:-1 group-title="polonia" group-title="regional",2081  Fightklub HD ... b73
+acestream://b73da828421018c98905ed05934b77ea35aa1b29
+#EXTINF:-1 group-title="polonia" group-title="regional",2082 Golf Channel ...689
+acestream://d4acffe8f08b7728d3b489ab5ca37398a5636689
+#EXTINF:-1 group-title="polonia" group-title="regional",2083 CANAL+ 1... 9de
+acestream://9def614ad2e9dab30a710ecb6868b4ed3746ca4e
+#EXTINF:-1 group-title="polonia" group-title="regional",2084 Eurosport 1 ...27f
+acestream://314eb626864faf52e01624361bd6906b5406127f
+#EXTINF:-1 group-title="polonia" group-title="regional",2085 Eurosport 2 ...27f
+acestream://7aa9cc819c6fa781dea6b4de3aa5393258b766d8
+#EXTINF:-1 group-title="francia" group-title="sport",2091 Bein Sports 1 ...fe0
+acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
+#EXTINF:-1 group-title="francia" group-title="sport",2092 Bein Sports 2 ...0bc
+acestream://edb507e38394d614c9ff55805c9d354ae13210bc
+#EXTINF:-1 group-title="francia" group-title="sport",2093 Bein Sports 3 ...cf8
+acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8
+#EXTINF:-1 group-title="rusia" group-title="sport",2101 Футбол HD ...6dd
+acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd
+#EXTINF:-1 group-title="rusia" group-title="sport",2102 MATCH! HD ...ef2
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 group-title="rusia" group-title="sport",2103 MATCH! Prime HD ...a12
+acestream://4b7c5f21b435d79c823e47572655a9c157a3ba12
+#EXTINF:-1 group-title="rusia" group-title="sport",2104 MATCH! Football 1 HD ...0a9
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 group-title="rusia" group-title="sport",2105 MATCH! Football 2 HD ...f04
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 group-title="rusia" group-title="sport",2106 MATCH! Football 3 HD ...40e
+acestream://b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 group-title="sport" group-title="ukrania",2107 Setanta Sports 1 ...707
+acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 group-title="sport" group-title="ukrania",2108 Setanta Sports 2 ...80c
+acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c
+#EXTINF:-1 group-title="rusia" group-title="sport",2109 EuroSport 1 HD ...a62
+acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62
+#EXTINF:-1 group-title="rusia" group-title="sport",2110 EuroSport 2 HD ...8e0
+acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 group-title="alemania" group-title="regional",2121 RTL+ 1 ...3d3
+acestream://a7319ebd54cb1db9a9db1574929ca8d305a323d3
+#EXTINF:-1 group-title="alemania" group-title="regional",2122 RTL+ 2 ...466
+acestream://e360a96fb4bbe1cb8a7862a6514c4c284eeec466
+#EXTINF:-1 group-title="alemania" group-title="regional",2123 RTL+ 3 ...d5b
+acestream://8b3c5f9ec938c3d3950bc4c989428d266bd4bd5b
+#EXTINF:-1 group-title="alemania" group-title="regional",2124 RTL+ 4 ...0a6
+acestream://784da1ced871f6d3f6bf25f29664bfd39f6130a6
+#EXTINF:-1 group-title="alemania" group-title="regional",2125 RTL+ 5 ...fe5
+acestream://81284e9a279ee23cbc4a7400bd9531f127d20fe5
+#EXTINF:-1 group-title="alemania" group-title="regional",2126 RTL+ 6 ...e30
+acestream://c065ab169f75ced1d34fbcab6b84a5fa4ca73e30
+#EXTINF:-1 group-title="alemania" group-title="regional",2127 Sky Sport 1 Austria HD ...a3e
+acestream://eec3f8107e008cec3679f76e078deeefd1348a3e
+#EXTINF:-1 group-title="alemania" group-title="regional",2128 Sky Sport 2 Austria HD ...16b
+acestream://ce4ae0c3491acd4272340029139ba25642e2516b
+#EXTINF:-1 group-title="alemania" group-title="regional",2129 Sky Sport 3 Austria HD ...c2f
+acestream://a435581e6cba56972e48cf4519d1b2af735eec2f
+#EXTINF:-1 group-title="alemania" group-title="regional",2130 Sky Sport 4 Austria HD ...b7e
+acestream://e6cce13cb4005ec3c7d77db47865385927a7ab7e
+#EXTINF:-1 group-title="alemania" group-title="regional",2131 Magenta Sport 1 ...072
+acestream://501141c649a2b78c4965cbf3257224181cc55072
+#EXTINF:-1 group-title="alemania" group-title="regional",2132 Magenta Sport 2 ...9ab
+acestream://ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab
+#EXTINF:-1 group-title="alemania" group-title="regional",2133 Magenta Sport 3 ...5b8
+acestream://d0ca51f6145514ee605c2ef5d5a137e2a08c95b8
+#EXTINF:-1 group-title="alemania" group-title="regional",2134 Magenta Sport 4 ...849
+acestream://1fb794b1503c5955b75ea0106ee6360b80d78849
+#EXTINF:-1 group-title="alemania" group-title="regional",2135 Magenta Sport 5 ...730
+acestream://428b92f3c71cd3cbf66ef6193808b39d16a52730
+#EXTINF:-1 group-title="alemania" group-title="regional",2136 Magenta Sport 6 ...cd8
+acestream://14317c55fadc80ef2b7fb42b3d53e8ccb3b52cd8
+#EXTINF:-1 group-title="alemania" group-title="regional",2137 Magenta Sport 7 ...9e4
+acestream://ac839cda9709255c21a98af455731f037e77a9e4
+#EXTINF:-1 group-title="alemania" group-title="regional",2138 Magenta Sport 8 ...175
+acestream://11c5823d4196a90b509f03df1fe78e13cfbbb175
+#EXTINF:-1 group-title="alemania" group-title="regional",2139 Magenta Sport 9 ...7d1
+acestream://86495fe134ff065d5217497babe6be33f81d37d1
+#EXTINF:-1 group-title="alemania" group-title="regional",2140 Magenta Sport 10 ...b29
+acestream://6058a4c0f2569bd81c687aa7dfb48b8a9569fb29
+#EXTINF:-1 group-title="alemania" group-title="regional",2141 Magenta Sport 11 ...cc6
+acestream://c21316ad4b7f44eaf6fcfb2c245c46de8b746cc6
+#EXTINF:-1 group-title="alemania" group-title="regional",2142 DAZN 1 DE ...229
+acestream://897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 group-title="alemania" group-title="regional",2143 DAZN 2 DE ...865
+acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1 group-title="alemania" group-title="regional",2144 NITRO DE ...089
+acestream://089f1b59317a99c1ce10259c4897714028752ae7
+#EXTINF:-1 group-title="alemania" group-title="regional",2145 SPORT1 ...5ff
+acestream://1950633a3723cb52b17c764125decc04445bd5ff
+#EXTINF:-1 group-title="alemania" group-title="regional",2146 SPORT1+ ...c2b
+acestream://e61b6538df35e5016635dfa2b3073f5b82ee4c2b
+#EXTINF:-1 group-title="alemania" group-title="regional",2147 ORF Sport+ ...974
+acestream://0dfa37340ca0300a41f7a78bd3a0f024c3296974
+#EXTINF:-1 group-title="alemania" group-title="regional",2148 Sky Sport 1 ...65d
+acestream://7c12288663069a12aff58f3f62e8ea47ab78c65d
+#EXTINF:-1 group-title="alemania" group-title="regional",2149 Sky Sport 2 ...f69
+acestream://fc9f1f580da8f641a5991d44b399982a3a069f69
+#EXTINF:-1 group-title="alemania" group-title="regional",2150 ProSieben HD ...0f4
+acestream://0f40f5793250117fbc0dc7a824cdcd531a8de41c
+#EXTINF:-1 group-title="alemania" group-title="regional",2151 Sky Sport F1 ...076
+acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
+#EXTINF:-1 group-title="alemania" group-title="regional",2152 ProSieben MAXX ...5f2
+acestream://40d73c46051360ce2ba7b329725440dc74d485f2
+#EXTINF:-1 group-title="alemania" group-title="regional",2153 Servus TV ...115
+acestream://988f4d88d74ec0d2b3584f6c7e067fcbdb501115
+#EXTINF:-1 group-title="alemania" group-title="regional",2154 ORF 1 ...363
+acestream://c9d6412050226de0968cea19a383b50dc1966363
+#EXTINF:-1 group-title="alemania" group-title="regional",2155 ORF 2 ...edd
+acestream://f5d3ea421c4c067b5c90161a8ae4d93482fb9edd
+#EXTINF:-1 group-title="alemania" group-title="regional",2156 ORF 3 ...86a
+acestream://41ac7892b8fde95d5110d83d7324044145c7f86a
+#EXTINF:-1 group-title="alemania" group-title="regional",2157 Sky Sport News ...6a8
+acestream://07cab7f4a1a4ecc0ed35bea52346f1b79b1016a8
+#EXTINF:-1 group-title="alemania" group-title="regional",2158 SPORTDIGITAL ...4e7
+acestream://5e94200ae8b1d95cb559fb150e5993d92e15d4e7
+#EXTINF:-1 group-title="alemania" group-title="regional",2159 ZDF ...316
+acestream://c71fb593810ce837545e8d8b384e50a42c35a316
+#EXTINF:-1 group-title="alemania" group-title="regional",2160 Eurosport 1 ...766
+acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766
+#EXTINF:-1 group-title="alemania" group-title="regional",2161 Eurosport 2 ...2c6
+acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
+#EXTINF:-1 group-title="alemania" group-title="regional",2162 Sky Bundesliga ...f3b
+acestream://38d8789a448dd0eaf99e0274b555974e4e8f3f3b
+#EXTINF:-1 group-title="alemania" group-title="regional",2163 Motorvision ...37f
+acestream://acd7e3ae185a376e6596e60a414bebbf3321b37f
+#EXTINF:-1 group-title="alemania" group-title="regional",2164 RTL HD ...ced
+acestream://bc9610c2cb92a71a5c17f357d66719fa1c054ced
+#EXTINF:-1 group-title="alemania" group-title="regional",2165 RTL 2 HD ...8de
+acestream://ece97e99e4272351c3656922509b138c760858de
+#EXTINF:-1 group-title="alemania" group-title="regional",2166 RTL UP ...55a
+acestream://e22dbfca8357e8026d2a273c610f14c2645e955a
+#EXTINF:-1 group-title="alemania" group-title="regional",2167 Super RTL ...606
+acestream://f4529e3b6c56d925c52172202170bd6558674606
+#EXTINF:-1 group-title="belarus",2201 Belarus 5 HD ...9a2
+acestream://9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040
+#EXTINF:-1 group-title="sport" group-title="🇮🇱 ısrael",2251 Sport 1 HD HD
+acestream://188ae96292ab09ddffa1adf649606cadc77a1c76
+#EXTINF:-1 group-title="sport" group-title="🇮🇱 ısrael",2252 Sport 2 HD
+acestream://91d55b166a56acf8604f114be8c4e4a01b255a9f
+#EXTINF:-1 group-title="sport" group-title="🇮🇱 ısrael",2253 Sport 3 HD
+acestream://e4fe8f324753ec40b2d3a238a64febd68c87cb0a
+#EXTINF:-1 group-title="sport" group-title="🇮🇱 ısrael",2254 Sport 4 HD
+acestream://440265fecde5d316e06fea019775208cf4c3feec
+#EXTINF:-1 group-title="sport" group-title="🇮🇱 ısrael",2255 Sport 5 HD
+acestream://df6a549d5defc547f34eb52c114ff08d8332fe13
+#EXTINF:-1 group-title="sport" group-title="🇮🇱 ısrael",2256 Sport 5+ HD
+acestream://020dd0e3c99c04b9ec60ffcb9fb83ad1849b35eb
+#EXTINF:-1 group-title="kids" group-title="🇹🇷 turkey",2261 Disney Jr. HD
+acestream://9373dd9e0cea693f6b2b2bb638a4e2e11f6034bb
+#EXTINF:-1 group-title="sport" group-title="🇹🇷 turkey",2262 Smart Spor HD
+acestream://9bc4c83abc04cb94a885e9de9a88aef98285d564
+#EXTINF:-1 group-title="sport" group-title="🇹🇷 turkey",2263 Smart Spor 2 HD
+acestream://d634b448b68285e3fc175ac148c479d130fe4d4d
+#EXTINF:-1 group-title="sport" group-title="🇹🇷 turkey",2264 HT SPOR HD
+acestream://dca707f147a718f07b34b943d160e95e86c60f99
+#EXTINF:-1 group-title="sport" group-title="🇹🇷 turkey",2265 TRT 3 SPOR HD
+acestream://8385188c9ae78dd8efd80ac061eb863d264d8f4f
+#EXTINF:-1 group-title="sport" group-title="🇹🇷 turkey",2266 Tivibu SPOR HD
+acestream://0c8d675aedb4a7e37a90df8a550a7769084ecfbb
+#EXTINF:-1 group-title="sport" group-title="🇹🇷 turkey",2267 Sport 2 HD
+acestream://367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51
+#EXTINF:-1 group-title="inglaterra",2271 Disney Junior HD
+acestream://95a4540f8ec86bd180b99a6f78262fcd0ace1339
